@@ -1,0 +1,32 @@
+{
+ "format": "gige-settings",
+ "saved": "2026-12-22 17:40:01",
+ "camera": "A3504CG100",
+ "name": "G6_曝光5800_R1.748_Gamma0.8",
+ "note": "V2 实验：最小豆间 ΔE00 最大（2.129）——最难分的豆对拉得最开。曝光 5800 / 红 1.748 / Gamma 0.8。",
+ "params": {
+  "BalanceRatioGreen": 1.0,
+  "BalanceRatioBlue": 1.4455986,
+  "Gain": 1.0,
+  "BlackLevel": 40,
+  "Brightness": 50,
+  "Saturation": 50,
+  "Hue": 50,
+  "DigitalShift": 0,
+  "PixelFormat": "BayerRG8",
+  "Width": 2592,
+  "Height": 1944,
+  "OffsetX": 0,
+  "OffsetY": 0,
+  "ColorTransformationEnable": true,
+  "BalanceWhiteAuto": "Off",
+  "ExposureAuto": "Off",
+  "GainAuto": "Off",
+  "ExposureTime": 5800.0,
+  "BalanceRatioRed": 1.748,
+  "Gamma": 0.8,
+  "ExposureTimeRaw": 58000
+ },
+ "source_group": "G6_EHRLGH",
+ "source_experiment": "V2 20261222 全因子 8 组 × 20 帧 = 160 张"
+}
